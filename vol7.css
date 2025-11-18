@@ -1,0 +1,210 @@
+body{
+
+background-color: deepskyblue;
+
+}
+
+
+#title{
+
+font-family: sans-serif;
+font-weight: 100;
+  color: lch(100% 0.01 296.81);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+
+}
+
+
+#vol7:hover{
+
+color: rgb(56, 201, 66);
+letter-spacing: 2px;
+font-size: x-large;
+text-decoration: wavy;
+
+}
+
+#head1{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hsl(0, 0%, 0%);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  
+
+}
+
+
+body {
+  margin:0px;
+  font-family: sans-serif;
+  text-align:center;
+}
+
+#container {
+  color:#000000;
+  text-transform: uppercase;
+  font-size:36px;
+  font-weight:bold;
+  font-family: sans-serif;
+  padding-top:200px;  
+  position:absolute;
+  width:100%;
+  bottom:45%;
+  display:block;
+  left: 450px;
+}
+
+#flip {
+  height:50px;
+  overflow:hidden;
+}
+
+#flip > div > div {
+  color:#fff;
+  padding:4px 12px;
+  height:45px;
+  margin-bottom:45px;
+  display:inline-block;
+}
+
+#flip div:first-child {
+  animation: show 5s linear infinite;
+}
+
+#flip div div {
+  background:hsl(322, 67%, 59%);
+}
+
+#flip div:first-child div {
+  background:#6f4ef3;
+
+}
+
+
+#flip div:last-child div {
+  background:#1ad636;
+}
+
+@keyframes show {
+  0% {margin-top:-270px;}
+  5% {margin-top:-180px;}
+  33% {margin-top:-180px;}
+  38% {margin-top:-90px;}
+  66% {margin-top:-90px;}
+  71% {margin-top:0px;}
+  99.99% {margin-top:0px;}
+  100% {margin-top:-270px;}
+}
+
+
+#para1{
+
+
+    font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.5);
+  width: 20%;
+  position: absolute;
+  left: 200px;
+}
+
+
+#measf{
+     position: relative;
+    left: 50px;
+    height: 300px;
+    width: 400px;
+}
+
+
+#para2{
+
+
+    font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.5);
+  width: 20%;
+  position: absolute;
+  left: 200px;
+  top: 70%;
+
+
+}
+
+#para3{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.5);
+  width: 20%;
+  position: absolute;
+  left: 630px;
+  top: 70%;
+
+}
+
+#para4{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.5);
+  width: 20%;
+  position: absolute;
+  left: 1000px;
+  top: 70%;
+
+
+}
+
+#age{
+
+
+    font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  text-shadow: 2px 2px 5px #ffffff;
+  width: 20%;
+  position: absolute;
+  left: 630px;
+  top: 105%;
+
+}
+
+#ASong{
+
+ position: absolute;
+  left: 700px;
+  top: 140%;
+
+
+
+}
+
+#home{
+
+
+position: absolute;
+left: 729px;
+top: 1040px;
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  text-shadow: 2px 2px 5px #ffffff;
+
+
+
+}
+
+
